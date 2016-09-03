@@ -1,0 +1,42 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.test
+.env.production
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+
+# Temporary files
+.tmp/
+temp/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional: lock files if you don’t want them tracked
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
